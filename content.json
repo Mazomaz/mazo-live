@@ -1,0 +1,84 @@
+{
+  "site": {
+    "title": "DJ MaZo",
+    "tagline": "House · Afro House · Tech House",
+    "ctaPrimary": {
+      "label": "Watch Latest Set",
+      "href": "#watch"
+    },
+    "ctaSecondary": {
+      "label": "Listen on SoundCloud",
+      "href": "#listen"
+    },
+    "accent": "#ff4d00"
+  },
+  "hero": {
+    "highlights": [
+      "Italian Supercup – Riyadh (Pre-match, Halftime & Final)",
+      "Boulevard City – Main Stage",
+      "Riyadh Marathon – MDLBEAST",
+      "URX Showcase – ADE (Amsterdam Dance Event)"
+    ]
+  },
+  "embeds": {
+    "youtube": [
+      {
+        "title": "YouTube — Latest Uploads",
+        "url": "https://www.youtube.com/@MAZO.DJ1"
+      }
+    ],
+    "soundcloud": [
+      {
+        "title": "SoundCloud — Featured Mix",
+        "url": "https://soundcloud.com/dj-mazo1"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "Instagram",
+      "href": "https://instagram.com/mazo.ofc"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@MAZO.DJ1"
+    },
+    {
+      "label": "SoundCloud",
+      "href": "https://soundcloud.com/dj-mazo1"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://tiktok.com/@dj.mazoo"
+    },
+    {
+      "label": "Snapchat",
+      "href": "https://snapchat.com/add/dj.mazo"
+    },
+    {
+      "label": "WhatsApp",
+      "href": "https://wa.me/966561196161"
+    }
+  ],
+  "about": {
+    "title": "About MaZo",
+    "body": "MaZo discovered his passion for music early, later diving into music theory and musicianship. In 2019 he shifted toward electronic music and began his DJ journey. Today, MaZo performs high-energy Tech House and Afro House sets and is also a certified music producer and sound engineer."
+  },
+  "urx": {
+    "title": "URX Contribution",
+    "body": "As the visionary behind URX, MaZo built a platform that uplifts underrated DJs and gives them a stage. URX blends cutting-edge production with diverse influences—connecting listeners through creativity, community, and transformative sound.",
+    "button": {
+      "label": "Explore URX",
+      "href": "https://www.instagram.com/uratedx/"
+    }
+  },
+  "bookings": {
+    "email": "mazo.dj2@gmail.com",
+    "phone": "+966 561 196 161",
+    "whatsapp": "+966 561 196 161"
+  },
+  "seo": {
+    "description": "DJ MaZo — Afro House & Tech House. Watch sets, listen to mixes, and connect.",
+    "ogImage": ""
+  }
+}
