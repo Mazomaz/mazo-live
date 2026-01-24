@@ -260,3 +260,11 @@ h2{
   .site-header{ height: 64px; }
   .site-logo{ height: 36px; }
 }
+
+
+/* Keep hero background fixed (no movement on scroll) */
+.hero__bg img{
+  position: fixed;
+  top: 0;
+  left: 0;
+}
