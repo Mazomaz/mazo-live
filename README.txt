@@ -1,31 +1,19 @@
-# mazo.live (static fan hub)
+MAZO.LIVE V1 (Performance-driven)
 
-This is a fast, one-page interactive landing page for DJ MaZo.
-You edit **content.json** (links + embeds + text) — no coding.
+Deploy fast with GitHub + Vercel:
 
-## Edit links & embeds
-Open `content.json` and replace:
-- YouTube URL: `embeds.youtube[0].url`
-- SoundCloud URL: `embeds.soundcloud[0].url`
-- Social links in `links[]`
+1) Create a GitHub repo (e.g. mazo-live)
+2) Upload all files in this folder
+3) Vercel → New Project → import repo → Deploy
+4) Vercel → Settings → Domains → add mazo.live
 
-Save → refresh the site.
+Edit:
+- content.json (links + featured video/audio + text)
 
-## Deploy (recommended: Vercel)
-1) Create a GitHub repo and upload these files:
-   - index.html
-   - style.css
-   - script.js
-   - content.json
-
-2) Vercel → New Project → import the repo → Deploy.
-
-3) Add your domain: `mazo.live`
-   - Vercel will show DNS records (A / CNAME) to add in your domain registrar.
-
-## Alternative deploy (Netlify)
-Drag & drop the folder in Netlify.
-
-## Notes
-- YouTube embedding uses the video ID automatically.
-- SoundCloud embeds any track/playlist link.
+Files:
+- index.html
+- style.css
+- script.js
+- content.json
+- hero-1920.jpg
+- hero-1080.jpg

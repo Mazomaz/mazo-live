@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>DJ MaZo | mazo.live</title>
-  <meta name="description" content="DJ MaZo — Afro House & Tech House. Watch sets, listen to mixes, and connect." />
-  <meta property="og:title" content="DJ MaZo | mazo.live" />
-  <meta property="og:description" content="Watch sets, listen to mixes, and connect." />
+  <title>MAZO | mazo.live</title>
+  <meta name="description" content="MAZO — Afro House · Tech House. Watch sets, listen to mixes, and connect." />
+  <meta property="og:title" content="MAZO | mazo.live" />
+  <meta property="og:description" content="Afro House · Tech House — Watch, listen, connect." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,57 +14,47 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="bg"></div>
+  <header class="hero" id="hero">
+    <picture class="hero__bg">
+      <source srcset="hero-1080.jpg" media="(max-width: 640px)">
+      <img src="hero-1920.jpg" alt="MAZO live performance" />
+    </picture>
+    <div class="hero__overlay" id="heroOverlay"></div>
+
+    <div class="hero__content">
+      <h1 id="artistName">MAZO</h1>
+      <p class="hero__tagline" id="tagline">Afro House · Tech House</p>
+      <div class="hero__accent" id="accentLine"></div>
+      <nav class="social" id="socialButtons"></nav>
+    </div>
+  </header>
+
   <main class="wrap">
-    <header class="hero">
-      <div class="badge">MAZO • PRESSKIT STYLE</div>
-      <h1 id="siteTitle">DJ MaZo</h1>
-      <p class="tagline" id="siteTagline">House · Afro House · Tech House</p>
-
-      <div class="ctas">
-        <a class="btn primary" id="ctaPrimary" href="#watch">Watch Latest Set</a>
-        <a class="btn ghost" id="ctaSecondary" href="#listen">Listen on SoundCloud</a>
-      </div>
-
-      <div class="stats" id="heroHighlights"></div>
-    </header>
-
-    <section class="card" id="links">
-      <h2>Connect</h2>
-      <div class="grid" id="linksGrid"></div>
+    <section class="block" id="video">
+      <div id="ytEmbed"></div>
     </section>
 
-    <section class="card" id="watch">
-      <h2>Watch</h2>
-      <div class="embeds" id="youtubeEmbeds"></div>
-      <p class="hint">Tip: replace the YouTube URL inside <span class="mono">content.json</span>.</p>
+    <section class="block" id="audio">
+      <div id="scEmbed"></div>
     </section>
 
-    <section class="card" id="listen">
-      <h2>Listen</h2>
-      <div class="embeds" id="soundcloudEmbeds"></div>
-      <p class="hint">Tip: paste any SoundCloud track/playlist URL in <span class="mono">content.json</span>.</p>
+    <section class="block subtle" id="credits">
+      <h2>Selected Performances</h2>
+      <div class="list" id="perfList"></div>
     </section>
 
-    <section class="card" id="about">
-      <h2 id="aboutTitle">About</h2>
-      <p id="aboutBody"></p>
+    <section class="block subtle" id="urx">
+      <p class="urx__copy" id="urxCopy"></p>
+      <a class="btn" id="urxBtn" href="#" target="_blank" rel="noopener">Explore URX</a>
     </section>
 
-    <section class="card" id="urx">
-      <h2 id="urxTitle">URX</h2>
-      <p id="urxBody"></p>
-      <a class="btn primary" id="urxBtn" href="#" target="_blank" rel="noopener">Explore URX</a>
-    </section>
-
-    <section class="card" id="bookings">
+    <section class="block subtle" id="bookings">
       <h2>Bookings</h2>
-      <div class="bookings">
-        <a id="emailLink" class="mini" href="#">Email</a>
-        <a id="phoneLink" class="mini" href="#">Call</a>
-        <a id="waLink" class="mini" href="#">WhatsApp</a>
+      <div class="book">
+        <a class="link" id="emailLink" href="#">Email</a>
+        <a class="link" id="waLink" href="#">WhatsApp</a>
       </div>
-      <p class="fineprint">© <span id="year"></span> DJ MaZo • mazo.live</p>
+      <p class="fine">© <span id="year"></span> MAZO • mazo.live</p>
     </section>
   </main>
 
