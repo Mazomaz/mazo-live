@@ -232,39 +232,3 @@ h2{
   overflow:hidden; clip:rect(0,0,0,0);
   white-space:nowrap; border:0;
 }
-
-
-/* Top fixed logo header */
-.site-header{
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 72px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 60;
-  background: linear-gradient(to bottom, rgba(0,0,0,0.55), rgba(0,0,0,0));
-  pointer-events: none;
-}
-
-.site-logo{
-  height: 42px;
-  width: auto;
-  pointer-events: auto;
-  filter: drop-shadow(0 6px 18px rgba(0,0,0,.55));
-}
-
-@media (max-width: 640px){
-  .site-header{ height: 64px; }
-  .site-logo{ height: 36px; }
-}
-
-
-/* Keep hero background fixed (no movement on scroll) */
-.hero__bg img{
-  position: fixed;
-  top: 0;
-  left: 0;
-}
