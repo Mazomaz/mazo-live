@@ -1,11 +1,15 @@
 {
   "name": "MAZO",
-  "tagline": "Afro House · Tech House",
+  "tagline": "House | Afro House | Tech",
   "accent": "#ff4d00",
   "socials": [
     {
       "label": "Instagram",
       "href": "https://instagram.com/mazo.ofc"
+    },
+    {
+      "label": "Snapchat",
+      "href": "https://www.snapchat.com/@dj.mazo"
     },
     {
       "label": "YouTube",

@@ -13,7 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body id="top">
   <header class="hero" id="hero">
     <picture class="hero__bg">
       <source srcset="hero-1080.jpg" media="(max-width: 640px)">
@@ -21,11 +21,16 @@
     </picture>
     <div class="hero__overlay" id="heroOverlay"></div>
 
-    <div class="hero__content">
+    <a class="mini-logo" href="#top" aria-label="Back to top">
+      <img src="mini-logo.png" alt="MAZO mini logo">
+    </a>
+
+    <div class="hero__content reveal" data-reveal>
+      <img class="hero__logo" src="logo.png" alt="MAZO logo">
       <h1 id="artistName">MAZO</h1>
-      <p class="hero__tagline" id="tagline">Afro House · Tech House</p>
+      <p class="hero__tagline" id="tagline">House | Afro House | Tech</p>
       <div class="hero__accent" id="accentLine"></div>
-      <nav class="social" id="socialButtons"></nav>
+      <nav class="social reveal" data-reveal id="socialButtons"></nav>
     </div>
   </header>
 
