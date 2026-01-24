@@ -168,7 +168,7 @@ h2{
 .hero__logo{
   width:min(520px, 78vw);
   height:auto;
-  margin:0 0 8px;
+  margin:0 0 10px;
   filter:drop-shadow(0 10px 24px rgba(0,0,0,.45));
 }
 
@@ -222,4 +222,13 @@ h2{
 [data-reveal].in{
   opacity:1;
   transform:translateY(0);
+}
+
+/* Accessibility: screen-reader only text */
+.sr-only{
+  position:absolute !important;
+  width:1px; height:1px;
+  padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0,0,0,0);
+  white-space:nowrap; border:0;
 }
